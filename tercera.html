@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tercera Ley de Newton</title>
+    <link rel="stylesheet" href="tercera.css">
+</head>
+<body>
+    <div class = "formulario_segunda">
+    <h1>Tercera Ley de Newton</h1>
+    <h2>Enunciado: Un balón con una masa de 1.0Kg es lanzado con una Fuerza de 10N sin fricción con dirección a una pared, ¿Con qué aceleración es devuelto el balón por la pared según la ley de acción y reacción?</h2>
+    <h2>Fórmulas: F=m*a</h2>
+    <h2>F=-F</h2>
+    <label>Masa (KG)</label>
+    <input type="number" id="masa" placeholder="Ingrese la masa (KG)">
+    <label>Fuerza (N)</label>
+    <input type="number" id="fuerza"  placeholder="Ingrese la fuerza (N)">
+    <h2>Respuesta:
+    <p>La aceleración de ACCIÓN es de: <span id="resultado">0</span>m/s²</p>
+    <p>La aceleración de REACCIÓN es de: <span id="resultado2">0</span>m/s²</p>
+    </h2>
+    <button class="btn_calcular" onclick="calcular()">Calcular la aceleración</button>
+    </div>
+
+    <canvas id="lienzoAnimacion3" width="600" height="150" style="background: #eee; border-radius: 8px; display: block; margin: 20px auto; border: 1px solid #ccc;"></canvas>
+
+    <a href="inicio.html" style="text-decoration: none;">
+        <button class="btn_incio">Regresa a la página de inicio</button>
+    </a>
+
+    <script src="tercera.js"></script>
+</body>
+</html>

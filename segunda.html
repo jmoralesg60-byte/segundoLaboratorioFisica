@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>leyes de Newton</title>
+    <link rel="stylesheet" href="segunda.css">
+</head>
+<body>
+    <div class = "formulario_segunda">
+    <h1>Segunda Ley de Newton</h1>
+    <h2>Enunciado: Una masa de 20Kg es empujada con una fuerza de 100N sin fricción. ¿Con qué aceleración viajó el objeto?</h2>
+    <h2>Fórmula: F=m*a</h2>
+    <label>Masa (KG)</label>
+    <input type="number" id="masa" placeholder="Ingrese la masa (KG)">
+    <label>Fuerza (N)</label>
+    <input type="number" id="fuerza"  placeholder="Ingrese la fuerza (N)">
+    <h2>
+    <p>La aceleración es de: <span id="resultado">0</span>m/s²</p>
+    </h2>
+    <button class="btn_calcular" onclick="calcular()">Calcular la aceleración</button>
+    </div>
+
+    <canvas id="lienzoAnimacion" width="600" height="150" style="background: #eee; border-radius: 8px; display: block; margin: 20px auto; border: 1px solid #ccc;"></canvas>
+
+    <a href="inicio.html" style="text-decoration: none;">
+        <button class="btn_incio">Regresa a la página de inicio</button>
+    </a>
+
+    <script src="segunda.js"></script>
+</body>
+</html>

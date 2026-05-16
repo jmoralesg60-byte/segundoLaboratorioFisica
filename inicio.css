@@ -1,0 +1,45 @@
+body {
+    background-image: url("symbol-scatter-haikei.svg");
+    color: rgb(15, 107, 220);
+    place-items: center;
+}
+
+.menu_inicio{
+    position: relative;
+    z-index: 3;
+    width: 90%;
+    margin: 50px 100px 25px 100px;
+    padding: 77px 30px 44px;
+    border-radius: 1.25rem;
+    background: #0a1d44;
+    text-align: center;
+    display: grid;
+    margin-right: 100px;
+    box-shadow: 0 0 20px #1a52c0;
+}
+
+.menu_inicio > a, .menu_inicio > buttom{
+    width: 100% ;
+    height: 50px;
+}
+
+.Imagen_fisica{
+    border-radius: 50%;
+    box-shadow: 0 0 20px #1a52c0;
+}
+
+.btn_leyes{
+    display: grid ;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    border-radius: 1.25rem;
+    place-items: center;
+    text-decoration: none;
+    background-color: #0a1d44;
+    color: aliceblue;
+    box-shadow: 0 0 20px #1a52c0;
+    margin: 0 auto;
+}
+
+
